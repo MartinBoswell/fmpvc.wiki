@@ -4,6 +4,8 @@ Using the freedom to add content here, I can provide an example use case based o
 
 We expect you have generated a full scan of the xml report of a solution that can contain multiple fmp files.
 
+You are on a unixish system (MacOSX, Linux) or have installed grep or better egrep on your system, available on the commandline.
+
 The tree of the fmp_text directory may now look like this:
 
 ```
@@ -22,10 +24,14 @@ The tree of the fmp_text directory may now look like this:
     ├── PrivilegeSets.txt
     ├── Relationships.txt
     ├── Scripts
+    │   ...
+    │   └── [FolderPathToMyScript(s)]\ (id\ n).txt
+    │   ...
     ├── Tables
     ├── Themes.txt
     └── ValueLists
 ```
+
 
 ## Challenge 1 - Script comments (History entries with datetimestamp, version, author)
 
