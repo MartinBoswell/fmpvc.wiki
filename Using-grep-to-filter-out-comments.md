@@ -98,10 +98,14 @@ The result is a list of all todos you commented in the scripts including the fol
 
 ## Postprocessing tipps
 
-I use a Filemaker Solution to postprocess the resulting file into a developer report. 
+I use a Filemaker Solution to postprocess the resulting file into a developer report.
+ 
 1. Use the "Insert from URL" script step to load the content into a global field and then into a variable.
+
 2. Use a previously created table called e.g. "importlines" and insert every line into a record. Create line numbers by a autopopulated field, that can be reset after every import.
+
 3. Postprocess every line to extract everything you need into seperate fields in the same record. You can use calculated fields or a script run.
+
 4. If you display the line and the resulting fields side by side, you can fix syntax errors easily by hand.
 
 Finally yo can export/import the result from the import buffer into the final place. Done!
