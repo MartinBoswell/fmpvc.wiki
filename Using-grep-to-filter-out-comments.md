@@ -37,15 +37,17 @@ The tree of the fmp_text directory may now look like this:
 
 We want to filter out all comments inside of scripts that follow a certain schema.
 
-Use the command to generate a list of all History entries in comments that follow the schema:
+We need to generate a list of all History entries in comments that follow the schema:
 
 any Filemaker Scriptstep comment that starts with a ISO datetime stamp (any leading spaces allowed):
 
-" 20141mdd_*" # means Oct., Nov. or Dec. 2014
+```" 20141mdd_*" # means Oct., Nov. or Dec. 2014```
 
 or
 
-" 2015mmdd_*" # means any date in 2015
+```" 2015mmdd_*" # means any date in 2015```
+
+Use the command:
 
 ```
 cd ../[mypath]/fmp_text/ ## This will cleanup/shorten the path listed by the grep command
