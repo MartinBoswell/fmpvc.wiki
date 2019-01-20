@@ -87,7 +87,7 @@ You can use the same markup to filter out those todo items using fmpvc and the f
 
 ### Sphinx todo directive markup
 
-The Sphinx todo directive starts with a ".. todo::" at the beginning of a line. In Sphinx it can be continued by indented followong lines. But this makes parsing harder in our case. So we leave this out in the example.
+The Sphinx todo directive starts with a ".. todo::" at the beginning of a line. In Sphinx it can be continued by indented following lines. But this makes parsing harder in our case. So we leave this out in the example.
 
 ```
 cd ../[mypath]/fmp_text/ ## This will cleanup/shorten the path listed by the grep command
